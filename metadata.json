@@ -1,0 +1,5 @@
+{
+  "name": "MotelFlow Manager",
+  "description": "Sistema de gestão interna para motéis com controle de quartos em tempo real, gestão de consumos e fechamento de caixa automatizado.",
+  "requestFramePermissions": []
+}
