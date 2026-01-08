@@ -41,6 +41,8 @@ export interface RoomSession {
   consumptions: ConsumptionItem[];
   paymentMethod?: PaymentMethod;
   totalValue?: number;
+  notes?: string;
+  discount?: number;
 }
 
 export interface Room {
